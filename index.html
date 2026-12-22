@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ContentFarm</title>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0; min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #0e1116; color: #e6e9ee;
+    display: flex; align-items: center; justify-content: center;
+    padding: 32px 20px;
+  }
+  main { max-width: 680px; width: 100%; }
+  h1 { font-size: 2rem; margin: 0 0 4px; letter-spacing: -0.02em; }
+  .tag { color: #8b95a5; margin: 0 0 28px; font-size: 0.95rem; }
+  h2 { font-size: 1.05rem; margin: 28px 0 8px; color: #cdd4df; }
+  p, li { line-height: 1.65; color: #b9c1cd; font-size: 0.98rem; }
+  ul { padding-left: 1.2em; }
+  a { color: #6ea8fe; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid #222833; color: #7b8494; font-size: 0.88rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ContentFarm</h1>
+  <p class="tag">A personal, single-operator tool for producing and publishing short-form videos.</p>
+
+  <p>ContentFarm is a private automation tool run by its own operator. It generates short vertical
+  videos and publishes them, through the YouTube Data API v3, to YouTube channels that the operator
+  owns and controls. There is no public sign-up and no third-party users: the application is used
+  only by its owner.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Generates short video clips from scripts.</li>
+    <li>Uploads each finished clip to one of the operator's own YouTube channels.</li>
+    <li>Uses the YouTube Data API <em>only</em> to upload videos and read back their status.</li>
+  </ul>
+
+  <h2>Data</h2>
+  <p>ContentFarm stores an OAuth refresh token for the operator's own Google account so it can call
+  the YouTube Data API. It does not collect, sell, or share any personal data of other people. The
+  full details are in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about the application or this site: <a href="mailto:rodrigez1994@gmail.com">rodrigez1994@gmail.com</a>.</p>
+
+  <footer>
+    ContentFarm &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a>
+  </footer>
+</main>
+</body>
+</html>
